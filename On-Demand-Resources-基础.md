@@ -1,3 +1,11 @@
-On-demand resources are app contents that are hosted on the App Store and are separate from the related app bundle that you download. They enable smaller app bundles, faster downloads, and richer app content. The app requests sets of on-demand resources, and the operating system manages downloading and storage. The app uses the resources and then releases the request. After downloading, the resources may stay on the device through multiple launch cycles, making access even faster.
 
-The resources can be of any type supported by bundles except for executable code. Table 1-1 shows supported on-demand resource types and indicates whether those types are included in the target as a file or in an asset catalog.
+On-demand resources(按需资源加载)是托管在app store里的应用程序内容，它和你下载的安装包是分开的。这个功能使应用程序有更小的安装包、更快的下载、和更丰富的程序内容。app请求一系列的On-Demand Resources，而操作系统管理下载和存储。app使用资源，之后会释放请求。下载完之后，资源会通过多重启动循环（multiple launch cycles）停留在设备上，使得访问速度更快。
+
+这个资源可以是任何安装包支持的类型，除了可执行代码。
+
+<table>
+<tr>
+<td>fsfsdsf<\td>
+<td>fsfsdsf<\td>
+<\tr>
+<\table>
