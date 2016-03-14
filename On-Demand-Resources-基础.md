@@ -3,7 +3,7 @@ On-demand resources(按需资源加载)是托管在app store里的应用程序�
 
 这个资源可以是任何安装包支持的类型，除了可执行代码。
 
-<table>
+<table border="1">
 <tr>
 <td>fsfsdsf</td>
 <td>fsfsdsf</td>
