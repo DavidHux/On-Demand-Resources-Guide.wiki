@@ -52,7 +52,7 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
 图1.1 传统app包含所有资源 
 ![传统app](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/adventure_no_odr_2x.png) 
 
-通过对不同级别创建不同on-demand resources的标签集，同时其他共享资源也不必包含在安装包内，可以大幅所见安装包的大小。图1.2 说明了一个更小的app安装包，他使用了使用托管在app store里的资源标签集。 
+通过对不同级别创建不同on-demand resources的标签集，同时其他共享资源也不必包含在安装包内，可以大幅缩减安装包的大小。图1.2 说明了一个更小的app安装包，它通过使用托管在app store里的资源标签集。 
 
 图1.2 使用了on-demand-resources的更小的app 
 ![smaller app](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/adventure_odr_2x.png) 
