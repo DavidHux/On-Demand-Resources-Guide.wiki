@@ -5,6 +5,11 @@ On-demand resources(按需资源加载)是托管在app store里的应用程序�
 
 <table border="1">
 <tr>
+<th>Type</th>
+<th>Asset catalog</th>
+<th>File</th>
+</tr>
+<tr>
 <td>fsfsdsf</td>
 <td>fsfsdsf</td>
 </tr>
