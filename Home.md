@@ -4,19 +4,19 @@ Welcome to the On-Demand-Resources-Guide wiki!
 
 ## 开始On-Demand Resources
 
-* [[On Demand Resources 基础|On Demand Resources 基础]]
+* [[On-Demand Resources 基础|On-Demand Resources 基础]]
 
-* [[启用On Demand Resources|启用On Demand Resources]]
+* [[启用On-Demand Resources|启用On-Demand Resources]]
 
 * [[创建和编辑tag|创建和编辑tag]]
 
-* [[On Demand Resources 需要的平台大小|On Demand Resources 需要的平台大小]]
+* [[On-Demand Resources 需要的平台大小|On-Demand Resources 需要的平台大小]]
 
 ## 管理On-Demand Resources
 
-* [[获取和下载On Demand Resources|获取和下载On Demand Resources]]
+* [[获取和下载On-Demand Resources|获取和下载On-Demand Resources]]
 
-* [[调试On Demand Resources|调试On Demand Resources]]
+* [[调试On-Demand Resources|调试On-Demand Resources]]
 
 ## 托管On-Demand Resources
 
@@ -32,4 +32,4 @@ Welcome to the On-Demand-Resources-Guide wiki!
 
 * [[测试优化|测试优化]]
 
-* [[On Demand Resource使用模式|On Demand Resource使用模式]]
+* [[On-Demand Resource使用模式|On-Demand Resource使用模式]]
