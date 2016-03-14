@@ -4,4 +4,4 @@ Welcome to the On-Demand-Resources-Guide wiki!
 
 ## 开始On-Demand Resources
 
-*  [[my internal link|]]
+*  [[On Demand Resources 基础|On Demand Resources 基础]]
