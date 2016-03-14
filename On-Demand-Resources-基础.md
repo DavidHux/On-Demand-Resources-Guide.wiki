@@ -47,4 +47,15 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
 
 在运行时刻，你通过一个tags集合请求远程资源。操作系统下载有这些标签标记的资源，保存在存储空间里直到app结束对他们的使用。当操作系统需要更多的存储空间时，他会清除与一个或多个不再保留的标签有联系的存储空间。被标记的资源在他们被清除之前可能会在设备上停留一段时间。更多有关请求使用被标记资源的信息，见[[获取和下载On Demand Resources|获取和下载On Demand Resources]] 
 
+继续游戏的例子，多级别游戏中用户只需要当前级和下一级的资源。图1.1 表示一个包含了所有级别所有资源的app安装包。 
+
+图1.1 传统app包含所有资源 
+![传统app](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/adventure_no_odr_2x.png) 
+
+通过对不同级别创建不同on-demand resources的标签集，同时其他共享资源也不必包含在安装包内，可以大幅所见安装包的大小。图1.2 说明了一个更小的app安装包，他使用了使用托管在app store里的资源标签集。 
+
+图1.2 使用了on-demand-resources的更小的app 
+![smaller app](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/adventure_odr_2x.png) 
+
+其他功能，你能指定在你的程序被安装时必须要加载的标签，设置资源请求的加载优先级，跟踪下载进度，对下载过不再使用的标签设置保护优先级。 
 
