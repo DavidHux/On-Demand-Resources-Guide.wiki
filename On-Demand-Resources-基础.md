@@ -31,3 +31,11 @@ On-demand resources(按需资源加载)是托管在app store里的应用程序�
 <td>Apple TV Image Stack</td> <td>√</td> <td>√</td>
 </tr>
 </table>
+
+
+一个数据文件可以包含任何类型的数据，除了可执行的Swift、Obj-C、C、或C++代码。通过脚本语言生成的文件可以是on-demand resources。
+
+## On-Demand Resources的好处 
+app通过On-Demand Resources可以获得的一些主要好处包括： 
+
+
