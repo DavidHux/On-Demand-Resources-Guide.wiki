@@ -77,15 +77,15 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
 **图1-3** On-Demand Resource生命周期  
 ![请求周期](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/ODR_flow_2x.png)  
 
-1. app向操作系统请求标签。
+1.app向操作系统请求标签。
    操作系统将请求的标签解释为包含相关资源的资源包。
    图1-4中，app请求和标签level1、Forest相关的资源。
 
 **图1-4** Request tags _Level1_ and _Forest_ 
 ![请求level1标签](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step2_2x.png)  
 
-\2. 与标签相关的资源包在本地，所以调到第六阶段。
-\3. 有一个或者更多资源包是托管在app store里的，因为它是第一次启动或者之前的加载已经被清除了（见下面的阶段9）。
+2.与标签相关的资源包在本地，所以调到第六阶段。    
+3.有一个或者更多资源包是托管在app store里的，因为它是第一次启动或者之前的加载已经被清除了（见下面的阶段9）。
    在图1-5中，所有的on-demand resources都托管在app store里。 
 
 **图1-5** All on-demand resources on the App Store 
