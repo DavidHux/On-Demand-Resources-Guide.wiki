@@ -89,4 +89,27 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
    在图1-5中，所有的on-demand resources都托管在app store里。 
 
 **图1-5** All on-demand resources on the App Store 
-![All on-demand resources on the App Store](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step1_2x.png)
+![All on-demand resources on the App Store](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step1_2x.png) 
+
+4. 操作系统开始将那些本地没有的相关资源包中的资源下载到设备上。 
+5. 请求的相关资源下载结束。 
+
+图1-6，与标签_level1_和_Forest_相关的资源被下载到设备上。   
+**图1-6** Downloading resources for Level1 and Forest   
+![Downloading resources for Level1 and Forest](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step3_2x.png)    
+
+6. 如果请求的资源下载成功，或者早已在本地，资源包的保留计数器会增长，然后提示app请求的tags可用。  
+图1-7中，app被提示相关资源可用。   
+图1-7 Making the resources for Level1 and Forest available    
+![Making the resources for Level1 and Forest available](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step4_2x.png)     
+
+可用之后，app使用相关资源。On-demand resources就会像一开始就被绑定下载的资源一样被使用。下图显示下载的资源怎样作为app中的实际一员。  
+**图1-8 **Accessing downloaded resources    
+![Accessing downloaded resources](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step5_2x.png)   
+
+7. app告诉操作系统它已经结束了对请求标签的使用。   
+8. 操作系统释放在本地的标签。方式是减小和该标签相关的资源包的保留计数器的大小。   
+   如果还有其他请求，转到阶段1。   
+9. 操作系统擦除本地的资源包缓存。   
+一个资源包可以被擦除的条件是，所有和它相关的标签都不再被请求保留。和一个标签相关的资源在它被擦除前会在设备上保留一段时间，包括跨应用程序启动。   
+再次请求从阶段1开始。你可以设置标签的保护优先级来影响擦除顺序。了解更多，查看[[
