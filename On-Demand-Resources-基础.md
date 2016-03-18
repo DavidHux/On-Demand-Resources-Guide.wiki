@@ -84,8 +84,8 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
 **图1-4** Request tags _Level1_ and _Forest_ 
 ![请求level1标签](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step2_2x.png)  
 
-2. 与标签相关的资源包在本地，所以调到第六阶段。
-3. 有一个或者更多资源包是托管在app store里的，因为它是第一次启动或者之前的加载已经被清除了（见下面的阶段9）。
+\2. 与标签相关的资源包在本地，所以调到第六阶段。
+\3. 有一个或者更多资源包是托管在app store里的，因为它是第一次启动或者之前的加载已经被清除了（见下面的阶段9）。
    在图1-5中，所有的on-demand resources都托管在app store里。 
 
 **图1-5** All on-demand resources on the App Store 
@@ -100,11 +100,11 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
 
 6. 如果请求的资源下载成功，或者早已在本地，资源包的保留计数器会增长，然后提示app请求的tags可用。  
 图1-7中，app被提示相关资源可用。   
-图1-7 Making the resources for Level1 and Forest available    
+**图1-7** Making the resources for Level1 and Forest available    
 ![Making the resources for Level1 and Forest available](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step4_2x.png)     
 
 可用之后，app使用相关资源。On-demand resources就会像一开始就被绑定下载的资源一样被使用。下图显示下载的资源怎样作为app中的实际一员。  
-**图1-8 **Accessing downloaded resources    
+**图1-8** Accessing downloaded resources    
 ![Accessing downloaded resources](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step5_2x.png)   
 
 7. app告诉操作系统它已经结束了对请求标签的使用。   
@@ -112,4 +112,4 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
    如果还有其他请求，转到阶段1。   
 9. 操作系统擦除本地的资源包缓存。   
 一个资源包可以被擦除的条件是，所有和它相关的标签都不再被请求保留。和一个标签相关的资源在它被擦除前会在设备上保留一段时间，包括跨应用程序启动。   
-再次请求从阶段1开始。你可以设置标签的保护优先级来影响擦除顺序。了解更多，查看[[
+再次请求从阶段1开始。你可以设置标签的保护优先级来影响擦除顺序。了解更多，查看[[获取和下载On Demand Resources|获取和下载On Demand Resources]]
