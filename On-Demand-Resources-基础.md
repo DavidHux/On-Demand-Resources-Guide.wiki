@@ -59,8 +59,34 @@ app通过On-Demand Resources可以获得的一些主要好处包括：
 
 其他功能，你能指定在你的程序被安装时必须要加载的标签，设置资源请求的加载优先级，跟踪下载进度，对下载过不再使用的标签设置保护优先级。 
 
-> asdadsaczxc
-> cxzczxcz
+##  On-Demand Resource生命周期 
 
-**__**
-> `cacacsasc`
+用户在第一次启动app时，只有被设置为预获取的On-Demand Resources是在设备上的。要了解如何设置资源为预获取，查看[[Prefetching Tags|Prefetching Tags]]。当用户和app交互时，app请求代表一组资源的标签，使用和这些标签相关的资源，然后提示操作系统它已经结束了对这些标签的使用。有时在这些结束之后，操作系统会清除一个或更多个标签。
+
+> **important**
+> app请求tags，不是单独的资源
+
+当你的app使用On-Demand Resources时，你可能会发现请求一个标签时会导致和其他标签相关的资源也被下载。这是因为操作系统用的是对下载共享资源优化过的资源包。一个标签可以导致多个资源包。资源包（asset packs）是在你的app生成时由Xcode生成的。还是那个游戏的例子，当level和level2共享某些资源时，Xcode会生成三个资源包。 
+
+* _level1_.只有标签level1的资源  
+* _level2_.只有标签level2的资源  
+* _level1 + level2_.同时有标签level1和level2的资源
+
+请求标签和相关资源的全部生命周期如图1-3所示。
+
+图1-3 On-Demand Resource生命周期  
+![请求周期](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/ODR_flow_2x.png)  
+
+1. app向操作系统请求标签。
+   操作系统将请求的标签解释为包含相关资源的资源包。
+   图1-4中，app请求和标签level1、Forest相关的资源。
+
+图1-4 Request tags _Level1_ and _Forest_ 
+![请求level1标签](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step2_2x.png)  
+
+2. 与标签相关的资源包在本地，所以调到第六阶段。
+3. 有一个或者更多资源包是托管在app store里的，因为它是第一次启动或者之前的加载已经被清除了（见下面的阶段9）。
+   在图1-5中，所有的on-demand resources都托管在app store里。 
+
+图1-5 All on-demand resources on the App Store 
+![All on-demand resources on the App Store](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/Art/step1_2x.png)
